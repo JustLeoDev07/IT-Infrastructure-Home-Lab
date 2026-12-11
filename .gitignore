@@ -1,0 +1,33 @@
+# VMware virtual machine files
+*.vmdk
+*.vmx
+*.vmem
+*.vmsn
+*.vmsd
+*.vmss
+*.nvram
+*.vmxf
+*.lck
+
+# Operating system installation media
+*.iso
+
+# Log files
+*.log
+
+# Credentials and sensitive information
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python generated files
+__pycache__/
+*.pyc
+.venv/
+
+# Temporary and operating system files
+*.tmp
+Thumbs.db
+.DS_Store
